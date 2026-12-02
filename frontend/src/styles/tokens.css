@@ -1,0 +1,96 @@
+/* Tokens de diseño de Croquetas Club. Todos los colores de la UI salen de aquí. */
+:root {
+  /* Paleta principal */
+  --cc-orange: #f49b45;
+  --cc-orange-hover: #e98a30;
+  --cc-orange-active: #d97b22;
+  --cc-cream: #fff8ed;
+  --cc-green: #438b68;
+  --cc-green-hover: #387758;
+  --cc-brown: #513d32;
+  --cc-sand: #f2d7b5;
+  --cc-white: #ffffff;
+  --cc-gray: #8a8178;
+
+  /* Paleta secundaria */
+  --cc-mint: #b6d9c2;
+  --cc-deep-green: #253d35;
+  --cc-peach: #f0a66c;
+  --cc-ice: #f5f7f2;
+
+  /* Roles semánticos */
+  --sem-bg: var(--cc-cream);
+  --sem-surface: var(--cc-white);
+  --sem-surface-muted: #fbefdf;
+  --sem-text: var(--cc-brown);
+  --sem-text-muted: var(--cc-gray);
+  --sem-primary: var(--cc-orange);
+  --sem-primary-hover: var(--cc-orange-hover);
+  --sem-primary-active: var(--cc-orange-active);
+  --sem-primary-fg: #3a2414;
+  --sem-success: var(--cc-green);
+  --sem-success-hover: var(--cc-green-hover);
+  --sem-success-soft: #e3f1e8;
+  --sem-danger: #c2483d;
+  --sem-danger-soft: #fbe5e1;
+  --sem-warning: #b9741f;
+  --sem-warning-soft: #fdeed9;
+  --sem-border: #ecdcc6;
+  --sem-border-strong: #dcc5a6;
+  --sem-ring: rgba(244, 155, 69, 0.45);
+  --sem-disabled: #e9e2d8;
+  --sem-disabled-fg: #a39a90;
+
+  /* Tipografía */
+  --cc-font-sans: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cc-font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.25rem;
+
+  /* Espaciado (escala de 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radios */
+  --cc-radius-sm: 0.5rem;
+  --cc-radius-md: 0.875rem;
+  --cc-radius-lg: 1.25rem;
+  --cc-radius-xl: 1.75rem;
+  --cc-radius-full: 9999px;
+
+  /* Sombras cálidas */
+  --cc-shadow-sm: 0 1px 2px rgba(81, 61, 50, 0.06), 0 1px 3px rgba(81, 61, 50, 0.05);
+  --cc-shadow-md: 0 4px 14px rgba(81, 61, 50, 0.08);
+  --cc-shadow-lg: 0 12px 32px rgba(81, 61, 50, 0.12);
+  --cc-shadow-focus: 0 0 0 3px var(--sem-ring);
+
+  /* Breakpoints (referencia; Tailwind usa los suyos equivalentes) */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+
+  /* Layout */
+  --header-h: 4rem;
+  --mobile-nav-h: 4.25rem;
+}

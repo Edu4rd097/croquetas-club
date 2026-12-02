@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "set FRONTEND_URL=http://localhost:5180&& backend\\.venv\\Scripts\\python.exe backend\\manage.py runserver 127.0.0.1:8010 --noreload"],
+      "port": 8010
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "set VITE_API_PROXY=http://127.0.0.1:8010&& npm --prefix frontend run dev -- --port 5180 --strictPort"],
+      "port": 5180
+    }
+  ]
+}

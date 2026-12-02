@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "leaflet/dist/leaflet.css";
+
+@theme inline {
+  --color-bg: var(--sem-bg);
+  --color-surface: var(--sem-surface);
+  --color-surface-muted: var(--sem-surface-muted);
+  --color-ink: var(--sem-text);
+  --color-muted: var(--sem-text-muted);
+  --color-primary: var(--sem-primary);
+  --color-primary-hover: var(--sem-primary-hover);
+  --color-primary-fg: var(--sem-primary-fg);
+  --color-success: var(--sem-success);
+  --color-success-hover: var(--sem-success-hover);
+  --color-success-soft: var(--sem-success-soft);
+  --color-danger: var(--sem-danger);
+  --color-danger-soft: var(--sem-danger-soft);
+  --color-warning: var(--sem-warning);
+  --color-warning-soft: var(--sem-warning-soft);
+  --color-line: var(--sem-border);
+  --color-line-strong: var(--sem-border-strong);
+  --color-sand: var(--cc-sand);
+  --color-mint: var(--cc-mint);
+  --color-peach: var(--cc-peach);
+  --color-ice: var(--cc-ice);
+  --color-deep: var(--cc-deep-green);
+  --color-cream: var(--cc-cream);
+  --font-sans: var(--cc-font-sans);
+  --font-display: var(--cc-font-display);
+  --radius-sm: var(--cc-radius-sm);
+  --radius-md: var(--cc-radius-md);
+  --radius-lg: var(--cc-radius-lg);
+  --radius-xl: var(--cc-radius-xl);
+  --shadow-sm: var(--cc-shadow-sm);
+  --shadow-md: var(--cc-shadow-md);
+  --shadow-lg: var(--cc-shadow-lg);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--sem-bg);
+    color: var(--sem-text);
+    font-family: var(--cc-font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--cc-font-display);
+    letter-spacing: -0.01em;
+  }
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--cc-shadow-focus);
+    border-radius: var(--cc-radius-sm);
+  }
+  ::selection {
+    background: var(--cc-sand);
+  }
+}
+
+.leaflet-container {
+  font-family: var(--cc-font-sans);
+  border-radius: var(--cc-radius-lg);
+  z-index: 0;
+}
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}

@@ -1,0 +1,6 @@
+-r base.txt
+pytest>=8.4
+pytest-django>=4.11
+pytest-cov>=6.2
+responses>=0.25
+ruff>=0.8
